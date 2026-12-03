@@ -1,0 +1,32 @@
+{
+  "colleges": [
+    {
+      "id": "psit-kanpur",
+      "name": "Pranveer Singh Institute of Technology",
+      "shortName": "PSIT",
+      "city": "Kanpur",
+      "domain": "",
+      "approved": true
+    },
+    {
+      "id": "iit-kanpur",
+      "name": "Indian Institute of Technology Kanpur",
+      "shortName": "IIT Kanpur",
+      "city": "Kanpur",
+      "domain": "",
+      "approved": true
+    },
+    {
+      "id": "hbtu-kanpur",
+      "name": "Harcourt Butler Technical University",
+      "shortName": "HBTU",
+      "city": "Kanpur",
+      "domain": "",
+      "approved": true
+    }
+  ],
+  "users": [],
+  "items": [],
+  "claims": [],
+  "notifications": []
+}
